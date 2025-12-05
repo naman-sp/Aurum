@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="description" content="Aurum MCX - The world's premier platform for real-time commodity spot prices, gold rates, and AI-driven market intelligence in India." />
+    <meta name="keywords" content="MCX, Gold Price India, Silver Spot, Commodity Trading, Market News, AI Finance" />
+    <meta name="theme-color" content="#050505" />
+    
+    <!-- PWA / Android Native Settings -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="manifest" href="/manifest.json" />
+    
+    <title>Aurum MCX | Live Commodity Spot Prices & Market Intel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cinzel:wght@400;600;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              display: ['"Cinzel"', 'serif'],
+              sans: ['"Lato"', 'sans-serif'],
+            },
+            colors: {
+              gold: {
+                100: '#FFF9E5',
+                200: '#FCEEB5',
+                300: '#F0D075',
+                400: '#E3B341',
+                500: '#C69214', // Richer Base Gold
+                600: '#9E7108',
+                700: '#785402',
+                800: '#543900',
+                900: '#332200',
+              },
+              obsidian: '#050505', // Darker black
+              charcoal: '#0F1115',
+            },
+            animation: {
+              'shimmer': 'shimmer 2.5s linear infinite',
+              'fade-in': 'fadeIn 0.5s ease-out forwards',
+              'pulse-gold': 'pulseGold 3s infinite',
+            },
+            keyframes: {
+              shimmer: {
+                '0%': { backgroundPosition: '-1000px 0' },
+                '100%': { backgroundPosition: '1000px 0' }
+              },
+              fadeIn: {
+                '0%': { opacity: '0', transform: 'translateY(10px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' }
+              },
+              pulseGold: {
+                '0%, 100%': { boxShadow: '0 0 0 0 rgba(198, 146, 20, 0)' },
+                '50%': { boxShadow: '0 0 15px 0 rgba(198, 146, 20, 0.3)' }
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #050505;
+        color: #e2e8f0;
+        overflow-x: hidden;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .glass-panel {
+        background: rgba(15, 17, 21, 0.85);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border: 1px solid rgba(198, 146, 20, 0.15);
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+      }
+      .text-gold-gradient {
+        background: linear-gradient(to right, #FCEEB5, #C69214, #FCEEB5);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-size: 200% auto;
+        animation: textShine 4s linear infinite;
+      }
+      @keyframes textShine {
+        to {
+          background-position: 200% center;
+        }
+      }
+      .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+      }
+      .scrollbar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.10.1",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "short_name": "Aurum",
+  "name": "Aurum MCX Markets",
+  "description": "Premium real-time commodity market tracker.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/565/565403.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/565/565403.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/?source=pwa",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#050505",
+  "background_color": "#050505"
+}
